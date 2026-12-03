@@ -1,0 +1,169 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-sans: "Segoe UI", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: "Consolas", "JetBrains Mono", monospace;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #0b4f6c;
+    color: #0f172a;
+    margin: 0;
+    padding: 0;
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .pb-safe {
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+
+  code, pre, .font-mono {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Authentic Windows 7 Frutiger Aero Desktop Aurora Wallpaper */
+.win7-desktop-bg {
+  background:
+    radial-gradient(ellipse 90% 60% at 75% 20%, rgba(114, 229, 242, 0.45) 0%, transparent 65%),
+    radial-gradient(ellipse 80% 70% at 20% 80%, rgba(42, 183, 202, 0.5) 0%, transparent 65%),
+    radial-gradient(ellipse 60% 50% at 50% 45%, rgba(56, 189, 248, 0.35) 0%, transparent 70%),
+    linear-gradient(135deg, #062c43 0%, #0b527b 35%, #1278a8 68%, #1e96b8 100%);
+  position: relative;
+}
+
+/* Windows 7 Aero Glass Outer Window Frame */
+.aero-window-frame {
+  background: linear-gradient(
+    160deg,
+    rgba(220, 238, 255, 0.58) 0%,
+    rgba(162, 204, 242, 0.44) 45%,
+    rgba(130, 182, 232, 0.52) 100%
+  );
+  backdrop-filter: blur(16px) saturate(145%);
+  -webkit-backdrop-filter: blur(16px) saturate(145%);
+  border: 1px solid rgba(255, 255, 255, 0.78);
+  box-shadow:
+    0 20px 50px rgba(3, 18, 32, 0.55),
+    0 4px 14px rgba(3, 18, 32, 0.3),
+    inset 0 1px 0 rgba(255, 255, 255, 0.85),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.25);
+  border-radius: 8px;
+  position: relative;
+}
+
+/* Diagonal Glass Reflection Streak */
+.aero-glass-sheen {
+  background: linear-gradient(
+    115deg,
+    rgba(255, 255, 255, 0.38) 0%,
+    rgba(255, 255, 255, 0.12) 26%,
+    rgba(255, 255, 255, 0) 26.5%,
+    rgba(255, 255, 255, 0) 58%,
+    rgba(255, 255, 255, 0.14) 58.5%,
+    rgba(255, 255, 255, 0.03) 78%,
+    transparent 100%
+  );
+  pointer-events: none;
+}
+
+/* Windows 7 Inner Client Area */
+.aero-client-area {
+  background: #f5f8fc;
+  border: 1px solid rgba(72, 114, 154, 0.55);
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.75),
+    inset 0 1px 3px rgba(15, 42, 74, 0.08);
+  border-radius: 4px;
+}
+
+/* Windows 7 Explorer Command Bar */
+.win7-command-bar {
+  background: linear-gradient(180deg, #fafdff 0%, #e7f0fa 50%, #d8e6f6 51%, #e3eefb 100%);
+  border-bottom: 1px solid #b5c9df;
+}
+
+/* Windows 7 Glossy Push Button */
+.win7-btn {
+  background: linear-gradient(180deg, #f8fbff 0%, #eaf2fb 49%, #d7e5f7 50%, #e4effb 100%);
+  border: 1px solid #8eaac8;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9), 0 1px 2px rgba(15, 23, 42, 0.06);
+  color: #152b44;
+  transition: transform 140ms cubic-bezier(0.16, 1, 0.3, 1), opacity 140ms ease;
+}
+
+.win7-btn:hover {
+  background: linear-gradient(180deg, #ffffff 0%, #eef6ff 49%, #c9e2fc 50%, #dcf0ff 100%);
+  border-color: #3c7fb1;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.95), 0 0 5px rgba(59, 153, 252, 0.35);
+}
+
+.win7-btn:active {
+  transform: scale(0.985);
+}
+
+.win7-btn-primary {
+  background: linear-gradient(180deg, #4da6ff 0%, #1d82e8 49%, #0c69c8 50%, #1a7ce0 100%);
+  border: 1px solid #094a91;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.55), 0 1px 3px rgba(9, 74, 145, 0.35);
+  color: #ffffff;
+}
+
+.win7-btn-primary:hover {
+  background: linear-gradient(180deg, #66b4ff 0%, #2a8ef0 49%, #0f73d9 50%, #278bf0 100%);
+  border-color: #063d7a;
+}
+
+.win7-btn-emerald {
+  background: linear-gradient(180deg, #34d399 0%, #10b981 49%, #059669 50%, #0d9f6e 100%);
+  border: 1px solid #065f46;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.55), 0 1px 3px rgba(6, 95, 70, 0.35);
+  color: #ffffff;
+}
+
+/* Windows 7 Title Bar Caption Buttons (Min / Max / Close) */
+.win7-caption-group {
+  background: linear-gradient(180deg, rgba(255,255,255,0.45) 0%, rgba(180,210,240,0.25) 100%);
+  border: 1px solid rgba(72, 108, 145, 0.65);
+  border-top: none;
+  border-radius: 0 0 5px 5px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.65), 0 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+.win7-close-btn {
+  background: linear-gradient(180deg, #f1998e 0%, #e05d4e 49%, #c23120 50%, #d84b39 100%);
+  color: #ffffff;
+  text-shadow: 0 -1px 0 rgba(120, 15, 5, 0.8);
+}
+
+.win7-close-btn:hover {
+  background: linear-gradient(180deg, #ffb2a8 0%, #f26c5d 49%, #d83725 50%, #ef5a47 100%);
+  box-shadow: 0 0 10px rgba(239, 68, 68, 0.85);
+}
+
+/* Windows 7 Superbar Taskbar */
+.win7-superbar {
+  background: linear-gradient(
+    180deg,
+    rgba(30, 62, 92, 0.74) 0%,
+    rgba(16, 37, 58, 0.82) 50%,
+    rgba(10, 25, 41, 0.9) 100%
+  );
+  backdrop-filter: blur(18px) saturate(160%);
+  -webkit-backdrop-filter: blur(18px) saturate(160%);
+  border-top: 1px solid rgba(255, 255, 255, 0.45);
+  box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+}
+
+/* Windows 7 Title Text Glow on Glass */
+.win7-title-glow {
+  color: #091d34;
+  text-shadow:
+    0 0 10px rgba(255, 255, 255, 0.95),
+    0 0 4px rgba(255, 255, 255, 0.9),
+    0 1px 1px rgba(255, 255, 255, 0.8);
+}
